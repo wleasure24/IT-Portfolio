@@ -10,7 +10,7 @@ During the period shown, Pi-hole received **47,820 queries from 24 active client
 
 ## Setup and testing
 
-1. Installed Pi-hole in a Debian virtual machine on my Proxmox VE host.
+1. Installed Pi-hole in a Debian LXC container on my Proxmox VE host.
 2. Reserved the server's IPv4 address through DHCP so clients could keep using the same DNS address.
 3. Tested a blocked domain with `nslookup` and checked the Pi-hole query log to confirm the server received the request and applied the block.
 

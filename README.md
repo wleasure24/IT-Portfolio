@@ -6,7 +6,11 @@ I'm building my career in **IT support, networking, systems administration, and 
 
 ## Start here
 
-**[Pi-hole DNS Server](projects/dns-server.md)** — I deployed a Debian VM on Proxmox, verified DNS filtering and investigated traffic across 24 active clients.
+**[Proxmox VE Home Lab](projects/home-lab.md)** — I use Windows and Ubuntu virtual machines for testing and separate LXC containers for Pi-hole and Wealth HQ.
+
+[![Proxmox inventory showing two LXC containers and three virtual machines, with private identifiers hidden](assets/homelab/proxmox-inventory.png)](projects/home-lab.md)
+
+**[Pi-hole DNS Server](projects/dns-server.md)** — I deployed a Debian LXC container on Proxmox, verified DNS filtering and investigated traffic across 24 active clients.
 
 [![Pi-hole query volume and client activity](assets/dns/dashboard.png)](projects/dns-server.md)
 
@@ -33,7 +37,7 @@ I'm building my career in **IT support, networking, systems administration, and 
 - **Networking:** UniFi access points, switches, firewalls, Cloud Gateway Ultra, DNS, DHCP and nslookup
 - **Security and IT support:** BitLocker recovery workflow, INKY email classification review
 - **MSP tools:** Datto RMM, Ninite and Windows Update
-- **Virtualization and lab work:** Running Windows VMs and a Debian Linux LXC container under Proxmox
+- **Virtualization and lab work:** Windows and Ubuntu VMs and Debian LXC containers on Proxmox VE
 - **Linux / self-hosting:** SSH, Debian package management, Bash, DHCP and IPv4 troubleshooting, Python virtual environments, Flask, Waitress and systemd
 
 ## Education and continuing learning
