@@ -6,7 +6,9 @@ I'm building my career in **IT support, networking, systems administration, and 
 
 ## Start here
 
-**[Wealth HQ — Self-Hosted Financial Dashboard](projects/wealth-hq.md)** — My newest hands-on project: deployed a Flask site in a Debian LXC container on Proxmox, fixed a DHCP/IPv4 issue, and configured automatic startup with systemd.
+**[Proxmox & Pi-hole](projects/home-lab.md#troubleshooting-dns-with-pi-hole)** — I set up DNS filtering in a Debian VM, tested blocking with `nslookup`, and investigated a DNS outage and a traffic spike on my home network.
+
+**[Wealth HQ — Self-Hosted Financial Dashboard](projects/wealth-hq.md)** — I deployed a Flask site in a Debian LXC container on Proxmox, fixed a DHCP/IPv4 issue, and configured automatic startup with systemd.
 
 [![Wealth HQ dashboard screenshot](assets/wealthhq/04-wealthhq-dashboard.png)](projects/wealth-hq.md)
 
@@ -16,7 +18,7 @@ I'm building my career in **IT support, networking, systems administration, and 
 
 | Area | What I've worked on | Documentation |
 | --- | --- | --- |
-| Home lab and virtualization | Windows virtual machines, test user accounts, hardware and basic networking | [Home Lab](projects/home-lab.md) |
+| Home lab and virtualization | Proxmox VE, Windows and Linux VMs, Pi-hole DNS filtering and DHCP reservations | [Home Lab](projects/home-lab.md) |
 | Wealth HQ self-hosted app | Debian LXC, DHCP/DNS troubleshooting, Python Flask dashboard, Waitress and systemd | [Wealth HQ](projects/wealth-hq.md) |
 | Networking and UniFi | Setting up UniFi wireless access points and configuring switches and firewalls with guidance at an MSP | [Networking Experience](projects/networking-unifi.md) |
 | Client-site infrastructure | Observed a telephone/intercom troubleshooting visit, equipment walkthrough and cable tracing with an MSP technician | [IT Closet Field Observation](projects/it-closet-field-observation.md) |
@@ -24,17 +26,17 @@ I'm building my career in **IT support, networking, systems administration, and 
 
 ## Technical skills and tools
 
-- **Operating systems:** Windows 11; Windows virtual machines
+- **Operating systems:** Windows 10/11, Ubuntu and Debian
 - **Hardware:** Desktop PC components and power supply replacement
-- **Networking:** UniFi access points, switches, firewalls; introductory networking lab work
+- **Networking:** UniFi access points, switches, firewalls, Cloud Gateway Ultra, DNS, DHCP and nslookup
 - **Security and IT support:** BitLocker recovery workflow, INKY email classification review
-- **MSP tools:** Datto RMM (familiarity; specific workflow details to be documented)
+- **MSP tools:** Datto RMM, Ninite and Windows Update
 - **Virtualization and lab work:** Running Windows VMs and a Debian Linux LXC container under Proxmox
-- **Linux / self-hosting:** Debian package management, Bash, DHCP and IPv4 troubleshooting, Python virtual environments, Flask, Waitress and systemd
+- **Linux / self-hosting:** SSH, Debian package management, Bash, DHCP and IPv4 troubleshooting, Python virtual environments, Flask, Waitress and systemd
 
 ## Education and continuing learning
 
-- **A.A. in Cybersecurity**, Allegany College of Maryland
+- **A.A.S. in Cybersecurity**, Allegany College of Maryland
 - Studying for **CompTIA A+**
 - Continuing to develop networking, security, and practical troubleshooting skills
 
