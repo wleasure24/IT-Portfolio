@@ -1,4 +1,4 @@
-# Home Lab: Windows Virtual Machines and Networking
+# Home Lab: Proxmox, Windows and Pi-hole
 
 ## Purpose
 
@@ -8,12 +8,10 @@ Build practical IT administration and troubleshooting skills in a personal test 
 
 - Dell OptiPlex 5060 Tower
 - Intel Core i5-8600 processor
-- 16 GB RAM
 - 80 GB SSD and 2 TB HDD
-- Windows 11 Home host
+- Proxmox VE host running Windows, Ubuntu and Debian guests
 - 8-port network switch
 
-These are the components documented for this lab; the setup may evolve over time.
 
 ## Work completed
 
@@ -22,19 +20,18 @@ These are the components documented for this lab; the setup may evolve over time
 3. Created example user identities for two employees, a manager, and an administrator to practice account organization.
 4. Explored networking hardware, including an 8-port switch.
 
-## What this demonstrates
+5. Connected to Ubuntu over SSH from Windows PowerShell.
+6. Deployed [Wealth HQ](wealth-hq.md) in a Debian LXC container and configured systemd to start the app on boot.
 
-- Basic virtual machine setup and resource management
-- Organizing test users and roles
-- Understanding the relationship between physical hardware, operating systems, and virtual environments
+## Troubleshooting DNS with Pi-hole
 
-## Next improvements
+I installed Pi-hole in a Debian VM and reserved its IPv4 address in DHCP so clients could consistently reach the resolver. I used `nslookup` to test a blocked domain and checked Pi-hole's query log to verify that the request reached the server.
 
-- Capture **sanitized** VM settings screenshots, with machine names and personal information removed.
-- Document the virtualization software and VM guest versions.
-- Add a simple network topology diagram.
-- Build a repeatable troubleshooting lab and record results.
+When websites stopped loading, I temporarily switched the Windows client's DNS server to 1.1.1.1. Names resolved again. That narrowed the problem to the original DNS path. I compared the IPv4 and IPv6 DNS settings on the client and UniFi Cloud Gateway Ultra. The test alone couldn't identify which setting caused the failure.
 
-## Scope
+I also investigated a spike in DNS requests while I was away. The timestamps and domains matched Netflix activity. That helped me distinguish background traffic from a problem worth escalating.
 
-This is an educational home lab, not a production enterprise environment. Tools or services considered for future installation are not listed as completed projects.
+## Next steps
+
+- Document the Windows test accounts and group permissions.
+- Test DNS resolution over IPv4 and IPv6 separately and record the results.
