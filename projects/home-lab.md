@@ -25,6 +25,8 @@ Build practical IT administration and troubleshooting skills in a personal test 
 
 ## Troubleshooting DNS with Pi-hole
 
+[See the DNS server setup, dashboard and client statistics](dns-server.md)
+
 I installed Pi-hole in a Debian VM and reserved its IPv4 address in DHCP so clients could consistently reach the resolver. I used `nslookup` to test a blocked domain and checked Pi-hole's query log to verify that the request reached the server.
 
 When websites stopped loading, I temporarily switched the Windows client's DNS server to 1.1.1.1. Names resolved again. That narrowed the problem to the original DNS path. I compared the IPv4 and IPv6 DNS settings on the client and UniFi Cloud Gateway Ultra. The test alone couldn't identify which setting caused the failure.

@@ -6,7 +6,9 @@ I'm building my career in **IT support, networking, systems administration, and 
 
 ## Start here
 
-**[Proxmox & Pi-hole](projects/home-lab.md#troubleshooting-dns-with-pi-hole)** — I set up DNS filtering in a Debian VM, tested blocking with `nslookup`, and investigated a DNS outage and a traffic spike on my home network.
+**[Pi-hole DNS Server](projects/dns-server.md)** — I deployed a Debian VM on Proxmox, verified DNS filtering and investigated traffic across 24 active clients.
+
+[![Pi-hole query volume and client activity](assets/dns/dashboard.png)](projects/dns-server.md)
 
 **[Wealth HQ — Self-Hosted Financial Dashboard](projects/wealth-hq.md)** — I deployed a Flask site in a Debian LXC container on Proxmox, fixed a DHCP/IPv4 issue, and configured automatic startup with systemd.
 
@@ -36,7 +38,7 @@ I'm building my career in **IT support, networking, systems administration, and 
 
 ## Education and continuing learning
 
-- **A.A.S. in Cybersecurity**, Allegany College of Maryland
+- **Associate of Applied Science in Cybersecurity**, Allegany College of Maryland
 - Studying for **CompTIA A+**
 - Continuing to develop networking, security, and practical troubleshooting skills
 
